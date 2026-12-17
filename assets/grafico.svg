@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="480" viewBox="0 0 920 480" role="img" aria-label="Preservation score per poetry record">
+<rect width="920" height="480" fill="#1d1018"/>
+<circle cx="26" cy="70" r="9" fill="#120a10" stroke="#6d4159" stroke-width="2"/>
+<circle cx="26" cy="142" r="9" fill="#120a10" stroke="#6d4159" stroke-width="2"/>
+<circle cx="26" cy="214" r="9" fill="#120a10" stroke="#6d4159" stroke-width="2"/>
+<circle cx="26" cy="286" r="9" fill="#120a10" stroke="#6d4159" stroke-width="2"/>
+<circle cx="26" cy="358" r="9" fill="#120a10" stroke="#6d4159" stroke-width="2"/>
+<circle cx="26" cy="430" r="9" fill="#120a10" stroke="#6d4159" stroke-width="2"/>
+<line x1="52" y1="0" x2="52" y2="480" stroke="#fb7185" stroke-width="2" opacity="0.55"/>
+<text x="76" y="34" fill="#fdf2f8" font-family="system-ui,sans-serif" font-size="21" font-weight="bold">ARA 1337 · Poetry Archive — preservation score per record</text>
+<text x="76" y="55" fill="#c99bb4" font-family="system-ui,sans-serif" font-size="13">Fictional demo records · 2026-12-17 · bar = completeness (0–100) · amber ring = duplicated record</text>
+<g font-family="system-ui,sans-serif">
+<line x1="76" y1="402.0" x2="890" y2="402.0" stroke="#4a2b3d" stroke-width="1"/><text x="64" y="406.0" fill="#c99bb4" font-size="12" text-anchor="end">0</text>
+<line x1="76" y1="318.0" x2="890" y2="318.0" stroke="#4a2b3d" stroke-width="1"/><text x="64" y="322.0" fill="#c99bb4" font-size="12" text-anchor="end">25</text>
+<line x1="76" y1="234.0" x2="890" y2="234.0" stroke="#4a2b3d" stroke-width="1"/><text x="64" y="238.0" fill="#c99bb4" font-size="12" text-anchor="end">50</text>
+<line x1="76" y1="150.0" x2="890" y2="150.0" stroke="#4a2b3d" stroke-width="1"/><text x="64" y="154.0" fill="#c99bb4" font-size="12" text-anchor="end">75</text>
+<line x1="76" y1="66.0" x2="890" y2="66.0" stroke="#4a2b3d" stroke-width="1"/><text x="64" y="70.0" fill="#c99bb4" font-size="12" text-anchor="end">100</text>
+<rect x="93.1" y="66.0" width="47.2" height="336.0" rx="7" fill="#f9a8d4"/>
+<circle cx="116.7" cy="40.0" r="7" fill="#1d1018" stroke="#fbbf24" stroke-width="3"/>
+<text x="116.7" y="24.0" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">100</text>
+<text x="116.7" y="426" fill="#fbcfe8" font-size="13" text-anchor="middle">P01</text>
+<text x="116.7" y="446" fill="#b98aa3" font-size="10.5" text-anchor="middle">1897</text>
+<rect x="174.5" y="133.2" width="47.2" height="268.8" rx="7" fill="#fb7185"/>
+<circle cx="198.1" cy="107.2" r="7" fill="#1d1018" stroke="#fbbf24" stroke-width="3"/>
+<text x="198.1" y="91.2" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">80</text>
+<text x="198.1" y="426" fill="#fbcfe8" font-size="13" text-anchor="middle">P02</text>
+<text x="198.1" y="446" fill="#b98aa3" font-size="10.5" text-anchor="middle">1897</text>
+<rect x="255.9" y="66.0" width="47.2" height="336.0" rx="7" fill="#f9a8d4"/>
+<text x="279.5" y="56.0" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">100</text>
+<text x="279.5" y="426" fill="#fbcfe8" font-size="13" text-anchor="middle">P03</text>
+<text x="279.5" y="446" fill="#b98aa3" font-size="10.5" text-anchor="middle">1962</text>
+<rect x="337.3" y="99.6" width="47.2" height="302.4" rx="7" fill="#f9a8d4"/>
+<text x="360.9" y="89.6" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">90</text>
+<text x="360.9" y="426" fill="#fbcfe8" font-size="13" text-anchor="middle">P04</text>
+<text x="360.9" y="446" fill="#b98aa3" font-size="10.5" text-anchor="middle">1924</text>
+<rect x="418.7" y="234.0" width="47.2" height="168.0" rx="7" fill="#fbbf24"/>
+<text x="442.3" y="224.0" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">50</text>
+<text x="442.3" y="426" fill="#fbcfe8" font-size="13" text-anchor="middle">P05</text>
+<text x="442.3" y="446" fill="#b98aa3" font-size="10.5" text-anchor="middle">????</text>
+<rect x="500.1" y="82.8" width="47.2" height="319.2" rx="7" fill="#f9a8d4"/>
+<text x="523.7" y="72.8" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">95</text>
+<text x="523.7" y="426" fill="#fbcfe8" font-size="13" text-anchor="middle">P06</text>
+<text x="523.7" y="446" fill="#b98aa3" font-size="10.5" text-anchor="middle">1936</text>
+<rect x="581.5" y="150.0" width="47.2" height="252.0" rx="7" fill="#fb7185"/>
+<text x="605.1" y="140.0" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">75</text>
+<text x="605.1" y="426" fill="#fbcfe8" font-size="13" text-anchor="middle">P07</text>
+<text x="605.1" y="446" fill="#b98aa3" font-size="10.5" text-anchor="middle">1740</text>
+<rect x="662.9" y="66.0" width="47.2" height="336.0" rx="7" fill="#f9a8d4"/>
+<text x="686.5" y="56.0" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">100</text>
+<text x="686.5" y="426" fill="#fbcfe8" font-size="13" text-anchor="middle">P08</text>
+<text x="686.5" y="446" fill="#b98aa3" font-size="10.5" text-anchor="middle">1903</text>
+<rect x="744.3" y="166.8" width="47.2" height="235.2" rx="7" fill="#fb7185"/>
+<text x="767.9" y="156.8" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">70</text>
+<text x="767.9" y="426" fill="#fbcfe8" font-size="13" text-anchor="middle">P09</text>
+<text x="767.9" y="446" fill="#b98aa3" font-size="10.5" text-anchor="middle">1941</text>
+<rect x="825.7" y="66.0" width="47.2" height="336.0" rx="7" fill="#f9a8d4"/>
+<text x="849.3" y="56.0" fill="#fdf2f8" font-size="13" font-weight="bold" text-anchor="middle">100</text>
+<text x="849.3" y="426" fill="#fbcfe8" font-size="13" text-anchor="middle">P10</text>
+<text x="849.3" y="446" fill="#b98aa3" font-size="10.5" text-anchor="middle">2018</text>
+</g>
+</svg>
